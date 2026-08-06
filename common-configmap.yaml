@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: common-configmap
+data:
+  USER_SERVICE_URL: "http://user-service-service"
+  PRODUCT_SERVICE_URL: "http://product-service-service"
