@@ -13,9 +13,9 @@ spec:
     metadata:
       labels:
         app: user-service
-    spec
+    spec:
       containers:
-      - name: user-service
-        image: noahgeerts/user-service:main-8d7fe35
-        ports:
-        - containerPort: 80
+        - name: user-service
+          image: noahgeerts/user-service:main-8d7fe35
+          ports:
+            - containerPort: 80
