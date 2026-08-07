@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: product-service
-          image: noahgeerts/product-service:main-f1fd9e3
+          image: noahgeerts/product-service:main-476238e
           ports:
             - containerPort: 3002
           envFrom:
