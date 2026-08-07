@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: user-service
-          image: noahgeerts/user-service:main-8d7fe35
+          image: noahgeerts/user-service:main-ce20894
           ports:
             - containerPort: 3000
           envFrom:
