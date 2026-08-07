@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: order-service
-          image: noahgeerts/order-service:main-9b59b8e
+          image: noahgeerts/order-service:main-14125e3
           ports:
             - containerPort: 3003
           envFrom:
